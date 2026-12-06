@@ -60,3 +60,4 @@ Daily total Stars snapshots (UTC), not individual stargazer records.
 | 2026-12-03 | 0 |
 | 2026-12-04 | 0 |
 | 2026-12-05 | 0 |
+| 2026-12-06 | 0 |
